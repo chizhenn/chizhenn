@@ -20,7 +20,7 @@ Final-year Computer Science (Artificial Intelligence) student at Universiti Mala
 | Project | Competition |
 |---|---|
 | [AI Supply Chain Rerouting](https://github.com/chizhenn/ai-supply-chain-rerouting) | EY Young Technology Professional Challenge 2025 (🏆 Top 15 Semi-Finalist) |
-| [DeepLing: AI Retirement Planner](https://github.com/chizhenn/deepling-ai-retirement-planner) | Alibaba Cloud AI Hackathon (🏆 Top 13 Finalist) |
+| [DeepLing: AI Retirement Planner](https://github.com/chizhenn/deepling-ai-retirement-planner) | Alibaba Cloud AI Hackathon 2025 (🏆 Top 13 Finalist) |
 
 ### Skills
 - **AI & ML:** PyTorch, scikit-learn, Hugging Face, LLMs, RAG, YOLO, OpenCV
