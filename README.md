@@ -18,7 +18,9 @@ Final-year Computer Science (Artificial Intelligence) student at Universiti Mala
 
 ### Skills
 **AI & ML:** PyTorch, scikit-learn, Hugging Face, LLMs, RAG, YOLO, OpenCV
+
 **Data:** Python, pandas, SQL, web scraping (Selenium, Playwright), SPSS
+
 **Engineering:** ROS, Node.js, Flask, Streamlit, Java, Android, Docker
 
 ### Contact
