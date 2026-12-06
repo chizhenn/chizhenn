@@ -16,6 +16,12 @@ Final-year Computer Science (Artificial Intelligence) student at Universiti Mala
 | [Food Composition Scrapers](https://github.com/chizhenn/food-composition-scrapers) | Scrapers for Malaysian and Singaporean food composition databases |
 | [Deep Learning with PyTorch](https://github.com/chizhenn/deep-learning-pytorch) | CNN, RNN, NLP, GAN and MLOps notebooks |
 
+### Hackathons
+| Project | Competition |
+|---|---|
+| [AI Supply Chain Rerouting](https://github.com/chizhenn/ai-supply-chain-rerouting) | EY Young Technology Professional Challenge 2025 (Strategic Lead) |
+| [DeepLing: AI Retirement Planner](https://github.com/chizhenn/deepling-ai-retirement-planner) | Alibaba Cloud AI Hackathon |
+
 ### Skills
 - **AI & ML:** PyTorch, scikit-learn, Hugging Face, LLMs, RAG, YOLO, OpenCV
 - **Data:** Python, pandas, SQL, web scraping (Selenium, Playwright), SPSS
