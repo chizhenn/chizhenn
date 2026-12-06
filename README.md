@@ -1,10 +1,10 @@
 ### Hi, I'm Chien Zhen 👋
 
-Final-year Computer Science (Artificial Intelligence) student at Universiti Malaya, graduating in March 2027. I build AI and data solutions, with a focus on healthcare.
+Final-year Computer Science (Artificial Intelligence) student at Universiti Malaya, graduating in March 2027. I build software, AI and data solutions, with a focus on healthcare.
 
 - 🏥 Data Science & AI Intern at **Angsana Health**
 - 💼 Technology Intern at **Accenture**
-- 🤖 Final-year project: an autonomous lab delivery robot (ROS, YOLO, fuzzy logic)
+- 🤖 Final-year project: **Autonomous Indoor Logistics Robot for Laboratory Materials Delivery**
 
 ### Featured Projects
 | Project | What it does |
@@ -17,11 +17,9 @@ Final-year Computer Science (Artificial Intelligence) student at Universiti Mala
 | [Deep Learning with PyTorch](https://github.com/chizhenn/deep-learning-pytorch) | CNN, RNN, NLP, GAN and MLOps notebooks |
 
 ### Skills
-**AI & ML:** PyTorch, scikit-learn, Hugging Face, LLMs, RAG, YOLO, OpenCV
-
-**Data:** Python, pandas, SQL, web scraping (Selenium, Playwright), SPSS
-
-**Engineering:** ROS, Node.js, Flask, Streamlit, Java, Android, Docker
+- **AI & ML:** PyTorch, scikit-learn, Hugging Face, LLMs, RAG, YOLO, OpenCV
+- **Data:** Python, pandas, SQL, web scraping (Selenium, Playwright), SPSS
+- **Engineering:** ROS, Node.js, Flask, Streamlit, Java, Android, Docker
 
 ### Contact
 📧 ooichienzhen@gmail.com · [LinkedIn](https://www.linkedin.com/in/chien-zhen-ooi-260898278)
